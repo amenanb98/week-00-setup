@@ -27,8 +27,11 @@ def main():
         Python version: 3.12.4 (main, ...)
         Today's date: 2026-12-09
     """
-    # TODO: print your name, sys.version, and today's date (date.today()).
-    raise NotImplementedError
+    
+    print("Name: Amenan Veronique Brou")
+    print("Python version:", sys.version)
+    print("Today's date:", date.today())
+
 
 
 if __name__ == "__main__":
